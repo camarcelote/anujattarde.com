@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Hiburan Game Online</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#0f172a;
+  color:#fff;
+}
+
+.header {
+  padding:15px;
+  text-align:center;
+  background:#020617;
+  font-weight:bold;
+  font-size:18px;
+}
+
+.container {
+  max-width:500px;
+  margin:auto;
+  padding:20px;
+}
+
+/* HERO */
+h1 {
+  font-size:24px;
+  margin-top:10px;
+  text-align:center;
+}
+
+.sub {
+  text-align:center;
+  color:#94a3b8;
+  font-size:14px;
+}
+
+/* RATING */
+.rating {
+  text-align:center;
+  margin-top:10px;
+  color:#facc15;
+}
+
+/* BUTTON */
+.btn {
+  display:block;
+  text-align:center;
+  margin:20px 0;
+  padding:15px;
+  background:#22c55e;
+  color:#000;
+  text-decoration:none;
+  border-radius:12px;
+  font-weight:bold;
+  font-size:16px;
+}
+
+/* CARD */
+.card {
+  background:#1e293b;
+  padding:15px;
+  border-radius:12px;
+  margin-top:12px;
+}
+
+.card h3 {
+  margin:0 0 5px;
+}
+
+.card p {
+  font-size:13px;
+  color:#cbd5e1;
+}
+
+/* FAKE USER */
+.user-online {
+  background:#020617;
+  padding:10px;
+  border-radius:10px;
+  text-align:center;
+  margin-top:15px;
+  font-size:13px;
+  color:#22c55e;
+}
+
+/* NOTIF */
+.notif {
+  position:fixed;
+  bottom:20px;
+  left:20px;
+  background:#1e293b;
+  padding:10px;
+  border-radius:10px;
+  font-size:12px;
+  display:none;
+}
+
+/* LOADING */
+#loading {
+  display:none;
+  text-align:center;
+  margin-top:10px;
+  color:#94a3b8;
+}
+</style>
+
+<script>
+function goLink(){
+  document.getElementById("loading").style.display="block";
+  setTimeout(function(){
+    window.location.href = "https://jvhteam.com/gads55?utm_source=google&utm_medium=cpc&utm_campaign=jos55_entertainment&utm_term={keyword}&device={device}";
+  }, 1800);
+}
+
+// fake notif user
+function showNotif(){
+  var notif = document.getElementById("notif");
+  notif.style.display = "block";
+  setTimeout(()=>{notif.style.display="none";}, 4000);
+}
+
+setInterval(showNotif, 7000);
+</script>
+
+</head>
+
+<body>
+
+<div class="header">
+  Portal Game Online
+</div>
+
+<div class="container">
+
+  <h1>Platform Game Online Seru & Mudah</h1>
+  <p class="sub">Akses cepat tanpa download, langsung dari perangkat kamu</p>
+
+  <div class="rating">★★★★★ 4.9 / 5 (12.000+ pengguna)</div>
+
+  <div class="user-online">
+    🔥 1,284 pengguna sedang online sekarang
+  </div>
+
+  <!-- CTA -->
+  <a href="javascript:void(0)" onclick="goLink()" class="btn">
+    ▶ Mulai Sekarang
+  </a>
+
+  <!-- BENEFIT -->
+  <div class="card">
+    <h3>⚡ Tanpa Instalasi</h3>
+    <p>Main langsung dari browser tanpa aplikasi tambahan.</p>
+  </div>
+
+  <div class="card">
+    <h3>📱 Multi Device</h3>
+    <p>Support semua perangkat termasuk Android & iOS.</p>
+  </div>
+
+  <div class="card">
+    <h3>🎮 Game Variatif</h3>
+    <p>Banyak pilihan hiburan ringan yang bisa dimainkan kapan saja.</p>
+  </div>
+
+  <div class="card">
+    <h3>🔐 Aman & Cepat</h3>
+    <p>Platform ringan dengan akses stabil dan cepat.</p>
+  </div>
+
+  <!-- CTA BAWAH -->
+  <a href="javascript:void(0)" onclick="goLink()" class="btn">
+    🚀 Lanjut ke Platform
+  </a>
+
+  <div id="loading">Menghubungkan ke platform...</div>
+
+</div>
+
+<div id="notif" class="notif">
+  🎉 Pengguna baru saja bergabung
+</div>
+
+</body>
+</html>
