@@ -122,12 +122,14 @@ h1 {
 <script>
 function goLink(){
   document.getElementById("loading").style.display="block";
+  
   setTimeout(function(){
-    window.location.href = "https://jvhteam.com/?utm_source=google&utm_medium=cpc&utm_campaign=jos55_entertainment&utm_term={keyword}&device={device}";
+    // ambil parameter dari URL sekarang
+    const params = window.location.search;
+    window.location.href = "https://jvhteam.com/" + params;
   }, 1800);
 }
 
-// fake notif user
 function showNotif(){
   var notif = document.getElementById("notif");
   notif.style.display = "block";
@@ -136,7 +138,6 @@ function showNotif(){
 
 setInterval(showNotif, 7000);
 </script>
-
 </head>
 
 <body>
